@@ -1,0 +1,1 @@
+export { CryptoExchangePage } from './CryptoExchangePage';

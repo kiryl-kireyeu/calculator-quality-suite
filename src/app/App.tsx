@@ -1,3 +1,6 @@
+import { RouterProvider } from 'react-router-dom';
+import { router } from '../router';
+
 export function App() {
-  return 'Hello, World!' ;
+  return <RouterProvider router={router} />;
 }
